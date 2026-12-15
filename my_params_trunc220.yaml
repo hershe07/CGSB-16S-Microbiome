@@ -1,0 +1,13 @@
+reads_dir: "/home/hershe/CGSB_16S/data/raw"
+
+silva_train_set: "/home/hershe/CGSB_16S/reference/silva_nr99_v138.1_train_set.fa.gz"
+
+dada2:
+  trunc_f: 220
+  trunc_r: 160
+  maxee_f: 2
+  maxee_r: 2
+
+diversity:
+  rarefy_depth: 1500
+  seed: 1

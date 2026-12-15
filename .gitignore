@@ -1,0 +1,47 @@
+# Raw sequencing data
+data/raw/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Reference database
+reference/
+
+# Large intermediate files
+*.rds
+*.bam
+*.sam
+results/filtered/
+
+# Snakemake temporary files
+.snakemake/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Working results
+results/
+
+# Binary intermediates
+*.rds
+*.bam
+*.sam
+
+# Filtered FASTQ intermediates in saved experiments
+**/filtered/
+
+# FASTQ files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Intermediate analysis files
+*.rds
+*.bam
+*.sam
+
+# Snakemake working directory
+.snakemake/

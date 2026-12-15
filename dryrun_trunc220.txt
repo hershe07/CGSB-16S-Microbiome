@@ -1,0 +1,276 @@
+Config file config.yaml is extended by additional config specified via the command line.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-15 13:14:49
+  Workflow ID: d4e519ec-f016-440e-946e-c500897ea04c
+  Platform: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43
+  Host: LAPTOP-QISFHR1O
+  User: hershe
+  Snakemake version: 9.24.0
+  Python version: 3.15.3 | packaged by conda-forge | (main, Dec 13 2026, 07:00:37) [GCC 15.3.0]
+  Command: /home/hershe/miniforge3/envs/cgsb/bin/snakemake -n --cores 2 --use-conda --configfile config.yaml my_params_trunc220.yaml
+  Snakefile: /home/hershe/CGSB_16S/Snakefile
+  Base directory: /home/hershe/CGSB_16S
+  Run directory: /home/hershe/CGSB_16S
+  Working directory: /home/hershe/CGSB_16S
+  Config file(s): [PosixPath('/home/hershe/CGSB_16S/config.yaml'), PosixPath('/home/hershe/CGSB_16S/my_params_trunc220.yaml'), 'config.yaml']
+  Config MD5: 31e60c1379c8d248c749e459b249c956
+
+Building DAG of jobs...
+Your conda installation is not configured to use strict channel priorities. This is however important for having robust and correct environments (for details, see https://conda-forge.org/docs/user/tipsandtricks.html). Please consider to configure strict priorities by executing 'conda config --set channel_priority strict'.
+Job stats:
+job            count
+-----------  -------
+filter_trim       19
+denoise            1
+taxonomy           1
+diversity          1
+all                1
+total             23
+
+
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D143_S209_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D143_S209_L001_R2_001.fastq
+    output: results/filtered/F3D143_S209_R1.fastq.gz, results/filtered/F3D143_S209_R2.fastq.gz, results/filtered/F3D143_S209.stats.tsv
+    log: logs/filter/F3D143_S209.log
+    jobid: 6
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D143_S209
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D145_S211_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D145_S211_L001_R2_001.fastq
+    output: results/filtered/F3D145_S211_R1.fastq.gz, results/filtered/F3D145_S211_R2.fastq.gz, results/filtered/F3D145_S211.stats.tsv
+    log: logs/filter/F3D145_S211.log
+    jobid: 8
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D145_S211
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D5_S193_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D5_S193_L001_R2_001.fastq
+    output: results/filtered/F3D5_S193_R1.fastq.gz, results/filtered/F3D5_S193_R2.fastq.gz, results/filtered/F3D5_S193.stats.tsv
+    log: logs/filter/F3D5_S193.log
+    jobid: 17
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D5_S193
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D1_S189_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D1_S189_L001_R2_001.fastq
+    output: results/filtered/F3D1_S189_R1.fastq.gz, results/filtered/F3D1_S189_R2.fastq.gz, results/filtered/F3D1_S189.stats.tsv
+    log: logs/filter/F3D1_S189.log
+    jobid: 14
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D1_S189
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D142_S208_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D142_S208_L001_R2_001.fastq
+    output: results/filtered/F3D142_S208_R1.fastq.gz, results/filtered/F3D142_S208_R2.fastq.gz, results/filtered/F3D142_S208.stats.tsv
+    log: logs/filter/F3D142_S208.log
+    jobid: 5
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D142_S208
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D6_S194_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D6_S194_L001_R2_001.fastq
+    output: results/filtered/F3D6_S194_R1.fastq.gz, results/filtered/F3D6_S194_R2.fastq.gz, results/filtered/F3D6_S194.stats.tsv
+    log: logs/filter/F3D6_S194.log
+    jobid: 18
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D6_S194
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D146_S212_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D146_S212_L001_R2_001.fastq
+    output: results/filtered/F3D146_S212_R1.fastq.gz, results/filtered/F3D146_S212_R2.fastq.gz, results/filtered/F3D146_S212.stats.tsv
+    log: logs/filter/F3D146_S212.log
+    jobid: 9
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D146_S212
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D8_S196_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D8_S196_L001_R2_001.fastq
+    output: results/filtered/F3D8_S196_R1.fastq.gz, results/filtered/F3D8_S196_R2.fastq.gz, results/filtered/F3D8_S196.stats.tsv
+    log: logs/filter/F3D8_S196.log
+    jobid: 20
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D8_S196
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D148_S214_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D148_S214_L001_R2_001.fastq
+    output: results/filtered/F3D148_S214_R1.fastq.gz, results/filtered/F3D148_S214_R2.fastq.gz, results/filtered/F3D148_S214.stats.tsv
+    log: logs/filter/F3D148_S214.log
+    jobid: 11
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D148_S214
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D2_S190_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D2_S190_L001_R2_001.fastq
+    output: results/filtered/F3D2_S190_R1.fastq.gz, results/filtered/F3D2_S190_R2.fastq.gz, results/filtered/F3D2_S190.stats.tsv
+    log: logs/filter/F3D2_S190.log
+    jobid: 15
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D2_S190
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D7_S195_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D7_S195_L001_R2_001.fastq
+    output: results/filtered/F3D7_S195_R1.fastq.gz, results/filtered/F3D7_S195_R2.fastq.gz, results/filtered/F3D7_S195.stats.tsv
+    log: logs/filter/F3D7_S195.log
+    jobid: 19
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D7_S195
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D147_S213_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D147_S213_L001_R2_001.fastq
+    output: results/filtered/F3D147_S213_R1.fastq.gz, results/filtered/F3D147_S213_R2.fastq.gz, results/filtered/F3D147_S213.stats.tsv
+    log: logs/filter/F3D147_S213.log
+    jobid: 10
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D147_S213
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D0_S188_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D0_S188_L001_R2_001.fastq
+    output: results/filtered/F3D0_S188_R1.fastq.gz, results/filtered/F3D0_S188_R2.fastq.gz, results/filtered/F3D0_S188.stats.tsv
+    log: logs/filter/F3D0_S188.log
+    jobid: 3
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D0_S188
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D9_S197_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D9_S197_L001_R2_001.fastq
+    output: results/filtered/F3D9_S197_R1.fastq.gz, results/filtered/F3D9_S197_R2.fastq.gz, results/filtered/F3D9_S197.stats.tsv
+    log: logs/filter/F3D9_S197.log
+    jobid: 21
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D9_S197
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D149_S215_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D149_S215_L001_R2_001.fastq
+    output: results/filtered/F3D149_S215_R1.fastq.gz, results/filtered/F3D149_S215_R2.fastq.gz, results/filtered/F3D149_S215.stats.tsv
+    log: logs/filter/F3D149_S215.log
+    jobid: 12
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D149_S215
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D144_S210_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D144_S210_L001_R2_001.fastq
+    output: results/filtered/F3D144_S210_R1.fastq.gz, results/filtered/F3D144_S210_R2.fastq.gz, results/filtered/F3D144_S210.stats.tsv
+    log: logs/filter/F3D144_S210.log
+    jobid: 7
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D144_S210
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D3_S191_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D3_S191_L001_R2_001.fastq
+    output: results/filtered/F3D3_S191_R1.fastq.gz, results/filtered/F3D3_S191_R2.fastq.gz, results/filtered/F3D3_S191.stats.tsv
+    log: logs/filter/F3D3_S191.log
+    jobid: 16
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D3_S191
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D141_S207_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D141_S207_L001_R2_001.fastq
+    output: results/filtered/F3D141_S207_R1.fastq.gz, results/filtered/F3D141_S207_R2.fastq.gz, results/filtered/F3D141_S207.stats.tsv
+    log: logs/filter/F3D141_S207.log
+    jobid: 4
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D141_S207
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule filter_trim:
+    input: /home/hershe/CGSB_16S/data/raw/F3D150_S216_L001_R1_001.fastq, /home/hershe/CGSB_16S/data/raw/F3D150_S216_L001_R2_001.fastq
+    output: results/filtered/F3D150_S216_R1.fastq.gz, results/filtered/F3D150_S216_R2.fastq.gz, results/filtered/F3D150_S216.stats.tsv
+    log: logs/filter/F3D150_S216.log
+    jobid: 13
+    reason: Params have changed since last execution: Union of exclusive params before and now across all output: before: 240 now: 220 
+    wildcards: sample=F3D150_S216
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule denoise:
+    input: results/filtered/F3D0_S188_R1.fastq.gz, results/filtered/F3D141_S207_R1.fastq.gz, results/filtered/F3D142_S208_R1.fastq.gz, results/filtered/F3D143_S209_R1.fastq.gz, results/filtered/F3D144_S210_R1.fastq.gz, results/filtered/F3D145_S211_R1.fastq.gz, results/filtered/F3D146_S212_R1.fastq.gz, results/filtered/F3D147_S213_R1.fastq.gz, results/filtered/F3D148_S214_R1.fastq.gz, results/filtered/F3D149_S215_R1.fastq.gz, results/filtered/F3D150_S216_R1.fastq.gz, results/filtered/F3D1_S189_R1.fastq.gz, results/filtered/F3D2_S190_R1.fastq.gz, results/filtered/F3D3_S191_R1.fastq.gz, results/filtered/F3D5_S193_R1.fastq.gz, results/filtered/F3D6_S194_R1.fastq.gz, results/filtered/F3D7_S195_R1.fastq.gz, results/filtered/F3D8_S196_R1.fastq.gz, results/filtered/F3D9_S197_R1.fastq.gz, results/filtered/F3D0_S188_R2.fastq.gz, results/filtered/F3D141_S207_R2.fastq.gz, results/filtered/F3D142_S208_R2.fastq.gz, results/filtered/F3D143_S209_R2.fastq.gz, results/filtered/F3D144_S210_R2.fastq.gz, results/filtered/F3D145_S211_R2.fastq.gz, results/filtered/F3D146_S212_R2.fastq.gz, results/filtered/F3D147_S213_R2.fastq.gz, results/filtered/F3D148_S214_R2.fastq.gz, results/filtered/F3D149_S215_R2.fastq.gz, results/filtered/F3D150_S216_R2.fastq.gz, results/filtered/F3D1_S189_R2.fastq.gz, results/filtered/F3D2_S190_R2.fastq.gz, results/filtered/F3D3_S191_R2.fastq.gz, results/filtered/F3D5_S193_R2.fastq.gz, results/filtered/F3D6_S194_R2.fastq.gz, results/filtered/F3D7_S195_R2.fastq.gz, results/filtered/F3D8_S196_R2.fastq.gz, results/filtered/F3D9_S197_R2.fastq.gz
+    output: results/dada2/seqtab_nochim.rds, results/dada2/read_tracking.tsv
+    log: logs/denoise.log
+    jobid: 2
+    reason: Input files updated by another job: results/filtered/F3D141_S207_R1.fastq.gz, results/filtered/F3D141_S207_R2.fastq.gz, results/filtered/F3D5_S193_R1.fastq.gz, results/filtered/F3D3_S191_R2.fastq.gz, results/filtered/F3D142_S208_R2.fastq.gz, results/filtered/F3D150_S216_R2.fastq.gz, results/filtered/F3D9_S197_R2.fastq.gz, results/filtered/F3D7_S195_R1.fastq.gz, results/filtered/F3D0_S188_R2.fastq.gz, results/filtered/F3D148_S214_R1.fastq.gz, results/filtered/F3D2_S190_R1.fastq.gz, results/filtered/F3D145_S211_R1.fastq.gz, results/filtered/F3D7_S195_R2.fastq.gz, results/filtered/F3D8_S196_R2.fastq.gz, results/filtered/F3D146_S212_R2.fastq.gz, results/filtered/F3D8_S196_R1.fastq.gz, results/filtered/F3D147_S213_R2.fastq.gz, results/filtered/F3D147_S213_R1.fastq.gz, results/filtered/F3D142_S208_R1.fastq.gz, results/filtered/F3D150_S216_R1.fastq.gz, results/filtered/F3D3_S191_R1.fastq.gz, results/filtered/F3D149_S215_R1.fastq.gz, results/filtered/F3D5_S193_R2.fastq.gz, results/filtered/F3D145_S211_R2.fastq.gz, results/filtered/F3D1_S189_R2.fastq.gz, results/filtered/F3D143_S209_R2.fastq.gz, results/filtered/F3D9_S197_R1.fastq.gz, results/filtered/F3D1_S189_R1.fastq.gz, results/filtered/F3D6_S194_R2.fastq.gz, results/filtered/F3D146_S212_R1.fastq.gz, results/filtered/F3D6_S194_R1.fastq.gz, results/filtered/F3D143_S209_R1.fastq.gz, results/filtered/F3D144_S210_R1.fastq.gz, results/filtered/F3D148_S214_R2.fastq.gz, results/filtered/F3D2_S190_R2.fastq.gz, results/filtered/F3D0_S188_R1.fastq.gz, results/filtered/F3D149_S215_R2.fastq.gz, results/filtered/F3D144_S210_R2.fastq.gz
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule taxonomy:
+    input: results/dada2/seqtab_nochim.rds, /home/hershe/CGSB_16S/reference/silva_nr99_v138.1_train_set.fa.gz
+    output: results/dada2/taxa.rds
+    log: logs/taxonomy.log
+    jobid: 22
+    reason: Input files updated by another job: results/dada2/seqtab_nochim.rds
+    threads: 2
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule diversity:
+    input: results/dada2/seqtab_nochim.rds, results/dada2/taxa.rds
+    output: results/diversity/alpha.tsv, results/diversity/alpha.pdf, results/diversity/bray_pcoa.pdf, results/diversity/genus_barplot.pdf
+    log: logs/diversity.log
+    jobid: 1
+    reason: Input files updated by another job: results/dada2/seqtab_nochim.rds, results/dada2/taxa.rds
+    resources: tmpdir=/tmp
+[Tue Dec 15 13:14:52 2026]
+rule all:
+    input: results/diversity/alpha.tsv, results/diversity/alpha.pdf, results/diversity/bray_pcoa.pdf, results/diversity/genus_barplot.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/diversity/genus_barplot.pdf, results/diversity/alpha.tsv, results/diversity/bray_pcoa.pdf, results/diversity/alpha.pdf
+    resources: tmpdir=/tmp
+Job stats:
+job            count
+-----------  -------
+filter_trim       19
+denoise            1
+taxonomy           1
+diversity          1
+all                1
+total             23
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all, denoise, diversity, taxonomy
+    params have changed since last execution:
+        filter_trim
+Some jobs were triggered by provenance information, see 'reason' section in the rule displays above.
+If you prefer that only modification time is used to determine whether a job shall be executed, use the command line option '--rerun-triggers mtime' (also see --help).
+If you are sure that a change for a certain output file (say, <outfile>) won't change the result (e.g. because you just changed the formatting of a script or environment definition), you can also wipe its metadata to skip such a trigger via 'snakemake --cleanup-metadata <outfile>'. 
+Rules with provenance triggered jobs: filter_trim
+
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
