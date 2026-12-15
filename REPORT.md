@@ -119,6 +119,10 @@ The alpha diversity measurements also showed only modest changes, and the genera
 
 Overall, reducing the forward truncation length to 220 bp did not substantially alter the main biological interpretation.
 
+**Figure 4. Alpha diversity after reducing forward truncation length to 220 bp.**
+
+![Alpha diversity - truncation 220](figures/trunc220/alpha.png)
+
 ### 4.2 Experiment 2: Effect of Rarefaction Depth
 
 The rarefaction depth was increased from 1,500 to 3,000 reads while keeping the default DADA2 parameters unchanged.
@@ -147,6 +151,10 @@ Mean observed richness increased in both groups, while Shannon diversity changed
 The increase in observed richness is consistent with the greater sampling depth used for each retained sample. However, the removal of two late samples also changed the composition of the group being analysed.
 
 This experiment demonstrates the trade-off associated with rarefaction depth. A higher threshold increases the sequencing depth required for each retained sample but may result in sample loss and reduced statistical power.
+
+**Figure 5. Alpha diversity after increasing rarefaction depth to 3000 reads.**
+
+![Alpha diversity - rarefaction 3000](figures/rarefy3000/alpha.png)
 
 ## 5. Overall Discussion and Conclusion
 
