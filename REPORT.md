@@ -177,7 +177,7 @@ Overall, the results suggest possible age-associated changes in mouse gut microb
 - Rarefaction resulted in the removal of two samples at the higher sequencing-depth threshold.
 - Beta diversity separation was visually assessed, and PERMANOVA was not performed.
 - The higher rarefaction experiment had an unequal number of samples between early and late groups.
-- The pipeline was executed locally using WSL2 rather than through the specified SLURM batch submission. Therefore, the local execution does not fulfil the cluster batch-run requirement unless an alternative is accepted by the instructor.
+- The pipeline was executed locally using WSL2 rather than through the specified SLURM batch submission. Therefore, the local execution does not fulfil the cluster batch-run requirement .
 
 ## 7. Reproducibility and Workflow Documentation
 
